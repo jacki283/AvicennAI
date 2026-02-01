@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    base: '/Avicenn-AI/', // 👈 مهم لـ GitHub Pages
+    base: '/Avicenn-AI/', 
 
     server: {
       port: 3000,
