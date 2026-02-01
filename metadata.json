@@ -1,0 +1,8 @@
+{
+  "name": "AvicennAI Healthcare Assistant",
+  "description": "An intelligent healthcare assistant that simplifies medical reports, tracks lab results, and provides safe, plain-language health guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
